@@ -2,9 +2,20 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.botsai/botsai",
   "title": "BotsAI",
-  "description": "Build AI chatbots for businesses from their website or documents, for their site and Telegram.",
-  "version": "1.0.0",
+  "description": "Build AI chatbots for any business from its website or documents, for its site and Telegram.",
+  "version": "1.1.0",
   "websiteUrl": "https://botsai.app",
+  "repository": {
+    "url": "https://github.com/aviavia/botsai-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://botsai.app/img/bot-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["640x640"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
