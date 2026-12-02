@@ -4,6 +4,8 @@ Build AI chatbots for any business straight from Claude, ChatGPT, Cursor or any 
 
 **Endpoint:** `https://botsai.app/mcp` (remote, Streamable HTTP, no install, no API key)
 
+**Sign-in is optional.** Building a bot needs no account: each bot gets an edit key. Sign in to BotsAI (OAuth, when your app asks) to manage all your bots without edit keys.
+
 ## Connect
 
 **Claude Code**
@@ -35,6 +37,7 @@ claude mcp add --transport http botsai https://botsai.app/mcp
 | `get_install_instructions` | Install steps for WordPress, Wix, Shopify, GoHighLevel, Webflow, Squarespace or plain HTML. |
 | `connect_telegram` | Connects the bot to a Telegram bot (token from @BotFather). |
 | `get_plans` | Plans and prices. |
+| `list_my_bots` | Your bots and their usage (signed in). |
 
 ## Try it
 
