@@ -50,3 +50,7 @@ Free: 2 bots, 100 replies/month each. Paid from $19/month. See https://botsai.ap
 - For AI agents: https://botsai.app/llms.txt
 - Terms: https://botsai.app/terms.html · Privacy: https://botsai.app/privacy.html
 - Support: support@botsai.app
+
+## License
+
+The files in this repository are MIT licensed (see `LICENSE`). Using the BotsAI service at botsai.app is subject to its [Terms of Use](https://botsai.app/terms.html).
