@@ -24,7 +24,7 @@ claude mcp add --transport http botsai https://botsai.app/mcp
 
 **Claude.ai / Claude Desktop:** Settings → Connectors → Add custom connector → `https://botsai.app/mcp`
 
-## Tools (11)
+## Tools (12)
 
 | Tool | What it does |
 |---|---|
@@ -36,6 +36,7 @@ claude mcp add --transport http botsai https://botsai.app/mcp
 | `list_conversations` | Reads recent visitor conversations and the leads (phones/emails) collected. |
 | `get_install_instructions` | Install steps for WordPress, Wix, Shopify, GoHighLevel, Webflow, Squarespace or plain HTML. |
 | `connect_telegram` | Connects the bot to a Telegram bot (token from @BotFather). |
+| `connect_whatsapp` | Connects the bot to the owner's own WhatsApp line from Whapi.Cloud (paid plans). |
 | `get_plans` | Plans and prices. |
 | `list_my_bots` | Your bots and their usage (signed in). |
 | `delete_bot` | Deletes a bot for good, after the user confirms. |
