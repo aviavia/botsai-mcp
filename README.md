@@ -24,7 +24,7 @@ claude mcp add --transport http botsai https://botsai.app/mcp
 
 **Claude.ai / Claude Desktop:** Settings → Connectors → Add custom connector → `https://botsai.app/mcp`
 
-## Tools
+## Tools (11)
 
 | Tool | What it does |
 |---|---|
@@ -38,6 +38,7 @@ claude mcp add --transport http botsai https://botsai.app/mcp
 | `connect_telegram` | Connects the bot to a Telegram bot (token from @BotFather). |
 | `get_plans` | Plans and prices. |
 | `list_my_bots` | Your bots and their usage (signed in). |
+| `delete_bot` | Deletes a bot for good, after the user confirms. |
 
 ## Try it
 
