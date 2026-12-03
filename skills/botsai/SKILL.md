@@ -5,35 +5,35 @@ description: Build, test, install and manage an AI customer-service chatbot for 
 
 # BotsAI
 
-BotsAI builds a chatbot that answers a business's customers from the business's own website and documents. Use the BotsAI MCP tools; never write chatbot code by hand.
+BotsAI builds a chatbot that answers a business's customers from the business's own website and documents. The BotsAI MCP tools do the building, so there is no chatbot code to write.
 
 ## Build a bot
 
-1. Ask for the business website (or the key facts if there is none), what the bot should do (answer questions, collect leads, send people to booking, recommend products, support customers) and the owner's email.
-2. Before sending the email, show the Terms of Use (https://botsai.app/terms.html) and Privacy Policy (https://botsai.app/privacy.html) and get the user's agreement; then call `create_bot` with `accept_terms: true`. The email unlocks 100 free replies a month and sends the owner the website code.
+1. Ask the user for the business website (or the key facts if there is none), what the bot should do (answer questions, collect leads, send people to booking, recommend products, support customers) and the owner's email.
+2. Before sending the email, show the user the Terms of Use (https://botsai.app/terms.html) and Privacy Policy (https://botsai.app/privacy.html) and ask whether they agree. If they do, call `create_bot` with `accept_terms: true`. The email unlocks 100 free replies a month and sends the owner the website code.
 3. Try the bot with `chat_with_bot`, using two or three questions a real customer would ask. If an answer is missing, add it with `add_knowledge` and try again. If an answer is outdated, `get_bot` lists the knowledge: fix it with `replace_knowledge`, or drop it with `remove_knowledge`.
 4. Call `get_install_instructions` for the user's website platform and show the one line of code with the steps.
 
-If the user is not signed in, `create_bot` returns an `edit_key`: give it to the user, tell them to keep it private, and pass it to later tools.
+If the user is not signed in, `create_bot` returns an `edit_key`. Give it to the user, explain that it works like a password for this bot, and pass it to later tools.
 
 ## A website and leads to a CRM (signed in)
 
-1. `create_website` for the bot: a one-page site written from what the bot knows, with its chat built in. Show the owner the texts and change anything with `update_website` (texts, template, colors, address).
-2. `publish_website`. If it isn't paid yet ($5/month per website), you get a PayPal link: give it to the owner to open themselves, never pay for them, then call `publish_website` again.
+1. `create_website` makes a one-page site from what the bot knows, with its chat built in. Show the owner the texts; `update_website` changes texts, template, colors or address.
+2. `publish_website` puts it online. If the $5/month add-on isn't paid yet, it returns a PayPal link. The owner opens and pays it themselves; then call `publish_website` again.
 3. Own domain: `connect_domain` returns the DNS record(s) the owner adds where they bought the domain; `check_domain` shows when it's connected.
-4. Leads to their CRM (paid plans): `add_webhook` with the CRM's inbound webhook address (GoHighLevel, a Zapier/Make/n8n hook, or their own system), then `test_webhook`. Show the signing secret once and keep it out of summaries.
+4. Leads to their CRM (paid plans): `add_webhook` with the CRM's inbound webhook address (GoHighLevel, a Zapier/Make/n8n hook, or their own system), then `test_webhook`. The signing secret is shown once: give it to the owner for their CRM setup.
 
 ## Manage bots
 
-- `list_my_bots` (signed in) or `get_bot` to see a bot.
-- `update_bot` to change its goals, tone, language, facts, welcome message or colours.
-- `list_conversations` to show what customers asked and the leads they left.
-- `connect_telegram` with the token from @BotFather; `connect_whatsapp` explains the WhatsApp setup; `disconnect_telegram` / `disconnect_whatsapp` stop a channel.
-- `get_plans` for prices; `delete_bot` only when the user clearly asks to delete.
+- `list_my_bots` (signed in) or `get_bot` shows a bot.
+- `update_bot` changes its goals, tone, language, facts, welcome message or colors.
+- `list_conversations` shows what customers asked and the leads they left.
+- `connect_telegram` takes the token the owner gets from @BotFather; `connect_whatsapp` explains the WhatsApp setup; `disconnect_telegram` / `disconnect_whatsapp` stop a channel.
+- `get_plans` lists prices. `delete_bot` deletes a bot for good, so use it only when the user asks for that.
 
-## Rules
+## Good practice
 
-- Bots answer only from the business's own content. Don't promise answers the content doesn't support; add the facts instead.
-- Install code goes on the user's own website. Never place a bot on a site the user doesn't own or manage.
-- Keep edit keys, Telegram and WhatsApp tokens and webhook secrets out of summaries and shared text.
-- Only write reviews on a website that the owner gave you; never invent them.
+- Bots answer only from the business's own content. When customers ask something the content doesn't cover, add the facts with `add_knowledge`.
+- The install code is for the user's own website, or a site they manage.
+- Edit keys, Telegram and WhatsApp tokens and webhook secrets are private to the owner, like passwords.
+- A website's reviews come only from reviews the owner provides.
