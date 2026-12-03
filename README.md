@@ -6,6 +6,8 @@ Guide with example prompts: https://botsai.app/build-with-ai/
 
 **Endpoint:** `https://botsai.app/mcp` (remote, Streamable HTTP, no install, no API key)
 
+**Nothing to install, no code runs on your machine.** What the server can reach, and how tokens, leads and webhooks are protected: [SECURITY.md](SECURITY.md).
+
 **Sign-in is optional.** Building a bot needs no account: each bot gets an edit key. Sign in to BotsAI (OAuth, when your app asks) to manage all your bots without edit keys.
 
 ## Connect
