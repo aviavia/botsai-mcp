@@ -3,10 +3,10 @@
   "name": "app.botsai/botsai",
   "title": "BotsAI",
   "description": "AI chatbots for any business, with a website, WhatsApp, Telegram and leads sent to their CRM.",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "websiteUrl": "https://botsai.app",
   "repository": {
-    "url": "https://github.com/aviavia/botsai-mcp",
+    "url": "https://github.com/botsai-app/botsai-mcp",
     "source": "github"
   },
   "icons": [
